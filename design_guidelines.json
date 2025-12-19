@@ -1,0 +1,166 @@
+{
+  "identity": {
+    "persona": "E1: The Anti-AI Designer",
+    "mission": "Create a 'Neighborhood Tech Garden' aesthetic that fuses the precision of computer hardware with the warmth of a local, women-owned community business.",
+    "core_principles": [
+      "Fusion: Tech Precision + Community Warmth",
+      "Emotion: Trust & Approachability over 'Hacker Cool'",
+      "Asymmetry: Use 'Tetris' grids to break the standard e-commerce monotony",
+      "Tactility: Use soft shadows and rounded corners to make digital products feel physical"
+    ]
+  },
+  "design_system": {
+    "typography": {
+      "headings": {
+        "font_family": "Outfit, sans-serif",
+        "weights": ["600", "700"],
+        "usage": "All section titles, hero text, and product names. Use tight tracking (-0.02em) for a modern feel.",
+        "import_url": "https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700&family=Inter:wght@400;500;600&display=swap"
+      },
+      "body": {
+        "font_family": "Inter, sans-serif",
+        "weights": ["400", "500"],
+        "usage": "Product descriptions, reviews, and UI elements."
+      }
+    },
+    "colors": {
+      "palette": {
+        "primary": {
+          "name": "Fresh Teal",
+          "tailwind": "teal-500",
+          "hex": "#14b8a6",
+          "usage": "Primary buttons, active states, key brand elements"
+        },
+        "secondary": {
+          "name": "Airy Sky",
+          "tailwind": "sky-400",
+          "hex": "#38bdf8",
+          "usage": "Background accents, secondary buttons, illustrations"
+        },
+        "accent": {
+          "name": "Warm Coral",
+          "tailwind": "orange-500",
+          "hex": "#f97316",
+          "usage": "Sale tags, urgent notifications, 'Limited Time' badges"
+        },
+        "neutral": {
+          "background": "slate-50",
+          "surface": "white",
+          "text_primary": "slate-900",
+          "text_secondary": "slate-600"
+        }
+      },
+      "gradients": {
+        "hero_bg": "bg-gradient-to-br from-teal-50 to-sky-50",
+        "card_hover": "hover:bg-gradient-to-br hover:from-white hover:to-teal-50/30"
+      }
+    },
+    "spacing": {
+      "container_padding": "px-4 md:px-8 lg:px-12",
+      "section_gap": "py-16 md:py-24",
+      "element_gap": "gap-6 md:gap-8"
+    },
+    "shapes": {
+      "radius": "rounded-xl",
+      "buttons": "rounded-full",
+      "cards": "rounded-2xl"
+    },
+    "shadows": {
+      "soft": "shadow-[0_4px_20px_-2px_rgba(0,0,0,0.05)]",
+      "hover": "shadow-[0_10px_40px_-10px_rgba(20,184,166,0.15)]"
+    }
+  },
+  "assets": {
+    "images": {
+      "hero": {
+        "url": "https://images.pexels.com/photos/15601239/pexels-photo-15601239.jpeg",
+        "alt": "High-performance custom gaming PC setup",
+        "category": "hero_main"
+      },
+      "about_owner": {
+        "url": "https://images.pexels.com/photos/6347543/pexels-photo-6347543.jpeg",
+        "alt": "Smiling woman business owner in office",
+        "category": "trust_signal"
+      },
+      "services": {
+        "repair": "https://images.pexels.com/photos/891141/pexels-photo-891141.jpeg",
+        "delivery": "https://images.pexels.com/photos/6969948/pexels-photo-6969948.jpeg"
+      },
+      "categories": {
+        "laptops": "https://images.pexels.com/photos/27436631/pexels-photo-27436631.jpeg",
+        "gaming": "https://images.pexels.com/photos/26597265/pexels-photo-26597265.jpeg",
+        "accessories": "https://images.pexels.com/photos/31726547/pexels-photo-31726547.jpeg"
+      }
+    },
+    "icons": {
+      "library": "lucide-react",
+      "preferred_set": ["Laptop", "Monitor", "Cpu", "Wrench", "Truck", "ShieldCheck", "Star", "Heart", "ShoppingBag"]
+    }
+  },
+  "layouts": {
+    "hero_section": {
+      "type": "Tetris Grid",
+      "structure": "grid-cols-1 lg:grid-cols-12 gap-8",
+      "elements": [
+        {
+          "role": "text_content",
+          "span": "col-span-full lg:col-span-5",
+          "content": "Headline + Trust Badges (Google Rating, Women-Owned) + CTA"
+        },
+        {
+          "role": "visual_collage",
+          "span": "col-span-full lg:col-span-7",
+          "content": "Overlapping composition of 'Gaming PC' (Hero Image) and 'Owner Portrait' (Trust Image) to blend Tech + Human."
+        }
+      ]
+    },
+    "product_grid": {
+      "type": "Bento Grid",
+      "structure": "grid-cols-1 md:grid-cols-3 lg:grid-cols-4 gap-6",
+      "card_style": "bg-white border border-slate-100 hover:border-teal-200 transition-all duration-300 group"
+    },
+    "trust_section": {
+      "style": "Soft Gradient Band",
+      "classes": "bg-teal-50/50 border-y border-teal-100",
+      "content": "Carousel of 5-star Google Reviews + 'Local Delivery' promise"
+    }
+  },
+  "components": {
+    "buttons": {
+      "primary": "bg-teal-600 hover:bg-teal-700 text-white rounded-full px-8 py-6 text-lg font-semibold shadow-lg hover:shadow-teal-500/25 transition-all",
+      "secondary": "bg-white text-slate-900 border-2 border-slate-200 hover:border-teal-500 hover:text-teal-600 rounded-full px-6 py-4 font-medium"
+    },
+    "cards": {
+      "product": "relative overflow-hidden bg-white rounded-2xl border border-slate-100 hover:shadow-xl transition-all duration-300",
+      "service": "p-8 bg-slate-50 rounded-3xl hover:bg-white hover:shadow-lg transition-all border border-transparent hover:border-teal-100"
+    },
+    "badges": {
+      "trust": "inline-flex items-center gap-2 px-3 py-1 rounded-full bg-teal-50 text-teal-700 text-sm font-medium border border-teal-100",
+      "sale": "absolute top-4 right-4 bg-orange-500 text-white px-3 py-1 rounded-full text-xs font-bold uppercase tracking-wider"
+    }
+  },
+  "universal_guidelines": {
+    "animation": {
+      "micro_interactions": "All interactive elements must have scale (0.98 active) or lift (-4px hover) effects.",
+      "transitions": "transition-all duration-300 ease-out",
+      "scroll_reveal": "Use 'framer-motion' for gentle fade-up effects on sections."
+    },
+    "accessibility": {
+      "contrast": "Ensure text-slate-600 is legible on slate-50. Use text-slate-700 if needed.",
+      "focus_states": "focus:ring-2 focus:ring-teal-500 focus:ring-offset-2",
+      "reduced_motion": "Respect prefers-reduced-motion media query."
+    },
+    "testing": {
+      "attribute": "data-testid",
+      "format": "kebab-case (e.g., 'add-to-cart-button', 'hero-cta')"
+    }
+  },
+  "instructions_to_main_agent": {
+    "step_1": "Install 'lucide-react' and 'framer-motion' if not present.",
+    "step_2": "Update 'tailwind.config.js' to include the custom colors (teal, sky, coral) and fonts (Outfit).",
+    "step_3": "Create the 'Hero' section using the 'Tetris Grid' layout defined above.",
+    "step_4": "Build the 'ProductCard' component with the specified hover effects and 'Add to Cart' functionality.",
+    "step_5": "Implement the 'About Us' section highlighting the 'Women-owned' aspect using the provided owner image.",
+    "step_6": "Ensure the 'Contact' page includes a placeholder for the Google Map and clear WhatsApp integration."
+  }
+}
